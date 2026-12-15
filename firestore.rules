@@ -1,0 +1,26 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function me() { return get(/databases/$(db)/documents/admins/$(request.auth.uid)).data; }
+    function ok() { return request.auth != null && exists(/databases/$(db)/documents/admins/$(request.auth.uid)) && me().active == true; }
+    function may(extra) { return ok() && (me().role in ['sysadmin','commissioner'] || me().role in extra); }
+    match /admins/{id} {
+      allow get: if request.auth != null && request.auth.uid == id;
+      allow list: if ok() && me().role == 'sysadmin';
+      allow write: if ok() && me().role == 'sysadmin' && request.auth.uid != id;
+    }
+    match /auditLogs/{id} {
+      allow read: if ok();
+      allow create: if ok() && request.resource.data.uid == request.auth.uid;
+      allow update, delete: if false;
+    }
+    match /voters/{id} { allow read: if ok(); allow write: if may(['voter_officer']); }
+    match /candidates/{id} { allow read: if ok(); allow write: if may(['candidate_officer']); }
+    match /results/{id} { allow read: if ok(); allow write: if may(['returning']); }
+    match /complaints/{id} { allow read: if ok(); allow write: if may(['complaints_officer']); }
+    match /positions/{id} { allow read: if ok(); allow write: if may([]); }
+    match /elections/{id} { allow read: if ok(); allow write: if may([]); }
+    match /announcements/{id} { allow read: if ok(); allow write: if may([]); }
+    match /settings/{id} { allow read: if ok(); allow write: if may([]); }
+  }
+}
