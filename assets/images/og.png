@@ -1,0 +1,117 @@
+#!/usr/bin/env python3
+"""MPREC Open Graph image generator.
+
+Run from the site root (the folder that holds index.html):
+    pip install pillow
+    python tools/generate_og.py              # writes assets/images/og.png and assets/images/og/<page>.png
+    python tools/generate_og.py --patch .    # also points each page's og:image at its own image
+
+Edit PAGES below to change titles. Optional fonts: put Sora-Bold.ttf and Inter-Regular.ttf in a ./fonts folder."""
+import os, re, sys
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+W, H = 1200, 630
+NAVY, NAVY2, ROYAL = (5, 13, 31), (10, 31, 68), (42, 91, 255)
+GOLD, GOLD2, WHITE, MUTED = (226, 185, 59), (201, 162, 39), (255, 255, 255), (201, 213, 242)
+SITE = "https://mprec.letsstudy.pro"
+OUT = "assets/images"
+FOOTER = "Official platform sponsor: LetsStudy Pro"
+
+# slug: (title lines, subtitle). "default" becomes og.png
+PAGES = {
+    "default": (["Your Voice.", "Your Vote.", "Your Representation."], "MPR Electoral Commission  |  TIA Mtwara"),
+    "about": (["About", "MPREC"], "A student-led digital election platform"),
+    "candidates": (["Meet the", "Candidates"], "Approved candidates and their manifestos"),
+    "election-calendar": (["Election", "Calendar"], "Every stage, from registration to appeals"),
+    "voter-registration": (["Register", "to Vote"], "Create your voter account"),
+    "voter-verification": (["Verify", "Your Voter Status"], "Check your eligibility"),
+    "results": (["Election", "Results"], "Provisional, under verification, official"),
+    "complaints": (["Submit a", "Complaint"], "Get a reference number and track your case"),
+    "appeals": (["Appeal a", "Decision"], "Not satisfied? Appeal within the period"),
+    "announcements": (["Commission", "Announcements"], "Official notices and updates"),
+    "faq": (["Frequently Asked", "Questions"], "Quick answers about voting"),
+    "contact": (["Contact the", "Commission"], "We are here to help"),
+}
+
+def font(size, bold=True):
+    bold_f = ["fonts/Sora-Bold.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "C:/Windows/Fonts/arialbd.ttf", "/System/Library/Fonts/Supplemental/Arial Bold.ttf"]
+    reg_f = ["fonts/Inter-Regular.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "C:/Windows/Fonts/arial.ttf", "/System/Library/Fonts/Supplemental/Arial.ttf"]
+    for p in (bold_f if bold else reg_f):
+        if os.path.exists(p):
+            return ImageFont.truetype(p, size)
+    return ImageFont.load_default()
+
+def background():
+    base = Image.new("RGB", (W, H), NAVY)
+    glow = Image.new("RGB", (W, H), NAVY)
+    g = ImageDraw.Draw(glow)
+    g.ellipse((-260, -320, 660, 430), fill=ROYAL)
+    g.ellipse((640, 320, 1460, 960), fill=GOLD2)
+    base = Image.blend(base, glow.filter(ImageFilter.GaussianBlur(170)), .5)
+    d = ImageDraw.Draw(base)
+    for x in range(0, W, 48): d.line((x, 0, x, H), fill=(19, 31, 62))
+    for y in range(0, H, 48): d.line((0, y, W, y), fill=(19, 31, 62))
+    return base
+
+def ballot():
+    cw, ch = 330, 410
+    card = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+    d = ImageDraw.Draw(card)
+    d.rounded_rectangle((0, 0, cw - 1, ch - 1), 24, fill=WHITE)
+    d.text((28, 28), "OFFICIAL BALLOT", font=font(18), fill=NAVY2)
+    d.line((28, 62, cw - 28, 62), fill=GOLD2, width=4)
+    for i in range(3):
+        y = 96 + i * 84
+        d.rounded_rectangle((28, y, 60, y + 32), 8, fill=GOLD if i == 0 else None, outline=NAVY2, width=3)
+        d.rounded_rectangle((82, y + 12, cw - 28 - i * 46, y + 20), 4, fill=(213, 220, 238))
+    d.line((36, 112, 43, 121, 54, 103), fill=NAVY2, width=5, joint="curve")
+    d.ellipse((cw - 128, ch - 128, cw - 28, ch - 28), fill=NAVY2, outline=GOLD2, width=4)
+    d.text((cw - 78, ch - 78), "VERIFIED", font=font(15), fill=GOLD, anchor="mm")
+    return card.rotate(-6, expand=True, resample=Image.BICUBIC)
+
+def render(lines, sub, path):
+    im = background().convert("RGBA")
+    card = ballot()
+    shadow = Image.new("RGBA", card.size, (0, 0, 0, 0))
+    shadow.putalpha(card.getchannel("A").point(lambda a: int(a * .6)))
+    shadow = shadow.filter(ImageFilter.GaussianBlur(22))
+    pos = (790, 105)
+    im.alpha_composite(shadow, (pos[0] + 8, pos[1] + 26))
+    im.alpha_composite(card, pos)
+    im = im.convert("RGB")
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((80, 64, 132, 116), 14, fill=GOLD)
+    d.text((106, 91), "M", font=font(32), fill=NAVY, anchor="mm")
+    d.text((150, 90), "MPREC", font=font(32), fill=WHITE, anchor="lm")
+    size = min(96, 360 // len(lines))
+    while size > 40 and max(d.textlength(t, font=font(size)) for t in lines) > 640:
+        size -= 4
+    y = 175
+    for i, t in enumerate(lines):
+        col = WHITE if len(lines) == 1 or i == 0 else (GOLD if i == 1 else MUTED)
+        d.text((80, y), t, font=font(size), fill=col)
+        y += int(size * 1.12)
+    d.rounded_rectangle((80, y + 14, 150, y + 20), 3, fill=GOLD)
+    d.text((80, y + 44), sub, font=font(28, False), fill=MUTED)
+    d.text((80, 566), FOOTER, font=font(22, False), fill=(151, 165, 200))
+    im.save(path, optimize=True)
+
+def patch(site_dir):
+    for slug in PAGES:
+        f = os.path.join(site_dir, ("index" if slug == "default" else slug) + ".html")
+        if slug == "default" or not os.path.exists(f):
+            continue
+        html = open(f, encoding="utf-8").read()
+        new = re.sub(r'<meta property="og:image" content="[^"]*">', '<meta property="og:image" content="%s/assets/images/og/%s.png">' % (SITE, slug), html)
+        open(f, "w", encoding="utf-8").write(new)
+
+def main():
+    os.makedirs(OUT + "/og", exist_ok=True)
+    for slug, (lines, sub) in PAGES.items():
+        render(lines, sub, OUT + ("/og.png" if slug == "default" else "/og/%s.png" % slug))
+        print("made", slug)
+    if "--patch" in sys.argv:
+        patch(sys.argv[sys.argv.index("--patch") + 1])
+
+if __name__ == "__main__":
+    main()
