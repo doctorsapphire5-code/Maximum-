@@ -3,197 +3,186 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<title>Admin · Sign in – MPREC</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%20xmlns%3Ac2pa%3D%22http%3A//c2pa.org/manifest%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23f1d36b%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9a227%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%230a1f44%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2210%22%20width%3D%2244%22%20height%3D%2244%22%20rx%3D%2210%22%20fill%3D%22url%28%23g%29%22/%3E%3Cpath%20d%3D%22M20%2044V22l12%2014%2012-14v22%22%20fill%3D%22none%22%20stroke%3D%22%230a1f44%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Cmetadata%3E%3Cc2pa%3Amanifest%3EAAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5NWYzZGE1NS05MWI4LTQwM2UtOWMwNy1mNDI1NDA4OGI0MmUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPBYQ7WZbPdwgBJc3ZpwXY8AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiN2NlN2U1Zi04YTM1LTQ2YTktODRjZi02MzcyYjk0ODE2YTVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNogUffsAKRHvplxvhgIxDFRAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggMDH%2Bpxmy29Vn86HsNOtcbcObSeI%2BfSdqlTfrHdeIEoWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLV28KUv%2BxvRZys8X4D7RskAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIKYXxFcH/o%2B0XzL0aDZlu0ulEfJXlzWG3iGnBgRF1HJIZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQITZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjk1ZjNkYTU1LTkxYjgtNDAzZS05YzA3LWY0MjU0MDg4YjQyZS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjc2MjIwOGZkLWFiNjItNDI4ZS05OGU5LTYwNDE1MjI2ZTgyZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAwMf6nGbLb1Wfzoew061xtw5tJ4j59J2qVN%2Bsd14gShaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggKGRXiGJx8H3Pm5wo%2BQa7yat3HIkjX28eARys9LHfWduiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg3cyuNPAfwOm3gR/O/KbPPBsNjgTBSYT4Ust/4vgmzVl0Y2xhaW1fZ2VuZXJhdG9yX2luZm%2BjZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj%2BOPEz5o%2BnMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1%2BUCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9%2B1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHCjZcgzaen%2BzL3TIj2uHkLqojWVUmx7t2cECbK9O6oXtTbQT1CXjHxnX1QrC9csgnIxPudXooHTAj9uxtQeqmA%3D%3C/c2pa%3Amanifest%3E%3C/metadata%3E%3C/svg%3E">
+<title>Sign in – MPREC</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a1f44'/%3E%3Crect x='10' y='10' width='44' height='44' rx='10' fill='%23c9a227'/%3E%3Cpath d='M20 44V22l12 14 12-14v22' fill='none' stroke='%230a1f44' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <script>document.documentElement.dataset.t=localStorage.getItem('t')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
 <style>
-/* MPREC Design System v1 — tokens, base, components. Load before page-specific CSS. */
-:root{
---navy-950:#050d1f;--navy-900:#0a1f44;--navy-800:#11295a;--royal-500:#2a5bff;--royal-600:#1f4fd8;--gold-300:#f1d36b;--gold-400:#e2b93b;--gold-500:#c9a227;
---ok:#168a4a;--warn:#b7791f;--err:#c0392b;
---font-d:Sora,system-ui,sans-serif;--font-b:Inter,system-ui,sans-serif;
---rad-sm:8px;--rad-md:12px;--rad-lg:20px;--rad-xl:28px;
---sh-1:0 1px 2px #0a1f4414,0 4px 14px #0a1f440d;--sh-2:0 14px 34px -10px #0a1f4440;--sh-3:0 30px 70px -20px #0a1f4466;
---ease:cubic-bezier(.2,.7,.2,1);
---bg:#fbfcff;--fg:#0b1630;--mu:#55627f;--cd:#f1f4fb;--sf:#fff;--bd:#dde4f2;--r:var(--royal-600);--n:var(--navy-900);--g:var(--gold-500)}
-[data-t=dark]{--bg:#050b1a;--fg:#e8eefc;--mu:#97a5c8;--cd:#0a1430;--sf:#0e1a38;--bd:#1f2e57;--r:#7b9cff;--sh-1:0 1px 2px #0006;--sh-2:0 14px 34px -10px #000a}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
-body{margin:0;font:16px/1.7 var(--font-b);background:var(--bg);color:var(--fg);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-a{color:var(--r);text-underline-offset:3px}:focus-visible{outline:3px solid var(--gold-400);outline-offset:3px;border-radius:6px}
-h1,h2,h3,.lg{font-family:var(--font-d)}h2{font:700 clamp(1.8rem,3.6vw,2.7rem)/1.12 var(--font-d);letter-spacing:-.02em;margin:0 0 12px}
-.w{max-width:1160px;margin:0 auto;padding:0 clamp(18px,4vw,32px)}.lead{color:var(--mu);margin:0 0 36px;max-width:62ch;font-size:1.05rem}
-.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:var(--gold-400);color:var(--navy-950);padding:8px 14px;border-radius:8px}
-.eyebrow{display:flex;align-items:center;gap:12px;font:600 .74rem var(--font-d);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-500);margin:0 0 14px}.eyebrow:after{content:"";height:1px;width:48px;background:currentColor;opacity:.5}
-/* Header */
-header{position:sticky;top:0;z-index:50;background:#050d1fbd;-webkit-backdrop-filter:saturate(1.5) blur(16px);backdrop-filter:saturate(1.5) blur(16px);border-bottom:1px solid #ffffff14;color:#fff}
-header .w{display:flex;align-items:center;gap:14px;min-height:68px}.lg{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;font-size:1.15rem;letter-spacing:-.01em}
-.mk{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--gold-300),var(--gold-500));color:var(--navy-950);display:grid;place-items:center;box-shadow:0 6px 18px -6px #c9a227cc}
-nav{display:flex;gap:2px;margin-left:auto;align-items:center}nav a,nav button{color:#e8eefc;background:none;border:0;font:500 .86rem var(--font-b);padding:9px 11px;border-radius:10px;text-decoration:none;cursor:pointer;transition:background .2s}nav a:hover,nav button:hover{background:#ffffff1f}
-nav .btn{padding:9px 16px;font-size:.84rem;margin-left:6px}.mn{display:none;margin-left:auto;background:none;border:1px solid #ffffff55;color:#fff;border-radius:10px;padding:7px 14px;font:inherit}
-@media(max-width:940px){.mn{display:block}nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--navy-950);flex-direction:column;align-items:stretch;padding:10px 20px 20px;border-bottom:1px solid #ffffff14}.o nav{display:flex}nav .btn{margin:8px 0 0;justify-content:center}}
-/* Buttons */
-.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;overflow:hidden;border:0;border-radius:var(--rad-md);padding:14px 24px;font:600 .95rem var(--font-d);color:#fff;text-decoration:none;cursor:pointer;background:linear-gradient(135deg,var(--royal-500),var(--navy-900));box-shadow:0 10px 24px -10px #2a5bffaa,inset 0 1px #ffffff30;transition:transform .25s var(--ease)}
-.btn:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,#ffffff45 50%,transparent 70%);transform:translateX(-120%);transition:transform .6s var(--ease)}.btn:hover{transform:translateY(-2px)}.btn:hover:after{transform:translateX(120%)}
-.btn.gd{background:linear-gradient(135deg,var(--gold-300),var(--gold-500));color:var(--navy-950);box-shadow:0 10px 26px -10px #c9a227cc,inset 0 1px #fff7}.btn.ol{background:#ffffff0f;border:1px solid #ffffff45;box-shadow:none}
-/* Hero */
-.hero{position:relative;isolation:isolate;overflow:hidden;color:#fff;padding:clamp(64px,10vw,128px) 0 clamp(72px,10vw,120px);background:radial-gradient(60% 80% at 12% 0,#2a5bff66,transparent 60%),radial-gradient(50% 70% at 100% 100%,#c9a22745,transparent 60%),radial-gradient(40% 50% at 72% 8%,#7b3fe42e,transparent 70%),var(--navy-950)}
-.hero:before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(#ffffff0c 1px,transparent 1px),linear-gradient(90deg,#ffffff0c 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:radial-gradient(circle at 30% 40%,#000,transparent 72%);mask-image:radial-gradient(circle at 30% 40%,#000,transparent 72%)}
-.hero:after{content:"";position:absolute;inset:0;z-index:-1;opacity:.07;mix-blend-mode:overlay;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
-.hero .w{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}@media(max-width:940px){.hero .w{grid-template-columns:1fr}.vis{display:none}}
-.hero h1{font:700 clamp(2.3rem,5.4vw,4rem)/1.05 var(--font-d);letter-spacing:-.03em;margin:0 0 18px}.hero h1 em{font-style:normal;background:linear-gradient(120deg,var(--gold-300),var(--gold-500));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{color:#c9d5f2;max-width:54ch;font-size:1.08rem}.cta{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0}
-.cd{display:flex;gap:10px}.cd div{background:#ffffff14;border:1px solid #ffffff26;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-radius:var(--rad-md);padding:12px 16px;text-align:center;min-width:74px}.cd b{display:block;font:700 1.7rem var(--font-d);color:var(--gold-400)}.cd small{font-size:.72rem;color:#c9d5f2;text-transform:uppercase;letter-spacing:.08em}
-.vis{position:relative;height:320px}.bp{position:absolute;width:268px;background:#fff;color:var(--navy-900);border-radius:16px;padding:20px 22px;box-shadow:0 30px 60px -12px #000a}
-.bp b{display:block;font:600 .8rem var(--font-d);border-bottom:2px solid var(--gold-500);padding-bottom:7px;margin-bottom:8px}.bp p{display:flex;gap:10px;align-items:center;margin:11px 0}.bp u{width:18px;height:18px;border:2px solid var(--navy-900);border-radius:5px;position:relative;flex:none}.bp s{height:6px;flex:1;background:#d5dcee;border-radius:3px}
-.bp u.on{background:var(--gold-500)}.bp u.on:after{content:"";position:absolute;left:4px;top:0;width:5px;height:10px;border:solid var(--navy-900);border-width:0 2.5px 2.5px 0;transform:rotate(40deg)}
-.b1{left:0;top:56px;rotate:-8deg;opacity:.45}.b2{left:62px;top:28px;rotate:-2deg;opacity:.75}.b3{left:132px;top:0;rotate:6deg}.stamp{position:absolute;right:-22px;bottom:-24px;width:72px;height:72px;border-radius:50%;border:3px solid var(--gold-500);background:var(--navy-900);display:grid;place-items:center;color:var(--gold-400);font:700 .6rem var(--font-d);letter-spacing:.06em;rotate:-14deg}
-@keyframes fl{50%{translate:0 -12px}}@media(prefers-reduced-motion:no-preference){.b3{animation:fl 6s ease-in-out infinite}.b2{animation:fl 7s ease-in-out -2s infinite}.b1{animation:fl 8s ease-in-out -4s infinite}}
-/* Sections and components */
-section{padding:clamp(60px,8vw,108px) 0}.alt{background:var(--cd)}
-.ft{background:var(--sf);border-block:1px solid var(--bd)}.ft ul{list-style:none;margin:0;padding:22px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;font:600 .9rem var(--font-d)}.ft li:before{content:"";display:inline-block;width:9px;height:9px;background:var(--gold-500);border-radius:50%;margin-right:10px;box-shadow:0 0 0 4px #c9a22733}
-.chips{display:flex;flex-wrap:wrap;gap:10px}.chip{background:var(--sf);border:1px solid var(--bd);border-radius:99px;padding:9px 18px;font-size:.93rem;box-shadow:var(--sh-1);transition:.25s var(--ease)}.chip:hover{border-color:var(--gold-500);transform:translateY(-2px)}
-.g{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));list-style:none;margin:0;padding:0}
-.c{position:relative;background:var(--sf);border:1px solid var(--bd);border-radius:var(--rad-lg);padding:26px;box-shadow:var(--sh-1);transition:transform .3s var(--ease),box-shadow .3s,border-color .3s}.c:before{content:"";position:absolute;left:26px;right:26px;top:-1px;height:2px;background:linear-gradient(90deg,var(--gold-500),transparent);opacity:0;transition:opacity .3s}
-.c:hover{transform:translateY(-4px);box-shadow:var(--sh-2);border-color:#c9a22780}.c:hover:before{opacity:1}.c h3{margin:0 0 6px;font-size:1.05rem;letter-spacing:-.01em}.c p{margin:0;color:var(--mu);font-size:.93rem}
-.n{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--royal-500),var(--navy-900));color:#fff;display:grid;place-items:center;font:700 1rem var(--font-d);margin-bottom:16px;box-shadow:0 8px 18px -8px #2a5bffaa}
-.tl{list-style:none;margin:0;padding:0 0 0 30px;border-left:2px solid var(--bd)}.tl li{position:relative;padding:0 0 22px 16px}.tl li:before{content:"";position:absolute;left:-39px;top:5px;width:16px;height:16px;border-radius:50%;background:var(--gold-500);border:4px solid var(--bg);box-shadow:0 0 0 2px var(--gold-500)}.tl b{font-family:var(--font-d)}.tl small{display:block;color:var(--mu)}
-.st,.badge{display:inline-flex;align-items:center;font:600 .74rem var(--font-d);padding:4px 12px;border-radius:99px;border:1px solid var(--gold-500);color:var(--fg);margin-bottom:10px}.badge.ok{border-color:var(--ok);color:var(--ok)}.badge.no{border-color:var(--err);color:var(--err)}
-.nt,.alert{border:1px solid #c9a22780;background:var(--sf);border-radius:var(--rad-md);padding:16px 20px;box-shadow:var(--sh-1)}.alert.er{border-color:#c0392b80}.alert.ok{border-color:#168a4a80}
-details{background:var(--sf);border:1px solid var(--bd);border-radius:var(--rad-md);padding:6px 22px;margin-bottom:12px;transition:border-color .25s}details[open]{border-color:#c9a22780;box-shadow:var(--sh-1)}
-summary{cursor:pointer;font:600 1rem var(--font-d);padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}summary::-webkit-details-marker{display:none}summary:after{content:"+";font-size:1.4rem;line-height:1;color:var(--gold-500);transition:rotate .25s var(--ease)}details[open] summary:after{rotate:45deg}details p{margin:0 0 16px;color:var(--mu)}
-.sp{position:relative;overflow:hidden;color:#fff;text-align:center;background:radial-gradient(60% 120% at 50% 0,#2a5bff55,transparent 70%),var(--navy-950)}.sp p{color:#c9d5f2;max-width:58ch;margin:10px auto}
-.field input,.field select,.field textarea{width:100%;font:inherit;padding:13px 14px;border:1.5px solid var(--bd);border-radius:var(--rad-md);background:var(--sf);color:var(--fg)}.field input:focus{border-color:var(--r);outline:0;box-shadow:0 0 0 4px #2a5bff26}
-table{border-collapse:separate;border-spacing:0;width:100%;border:1px solid var(--bd);border-radius:var(--rad-md);overflow:hidden}th{background:var(--cd);font:600 .8rem var(--font-d);text-align:left}td,th{padding:12px 14px;border-bottom:1px solid var(--bd)}
-footer{background:var(--navy-950);color:#c9d5f2;padding:44px 0;font-size:.88rem}footer a{color:var(--gold-400);margin-right:16px;text-decoration:none}footer a:hover{text-decoration:underline}footer p{margin:10px 0}
-.js .rv{opacity:0;translate:0 24px;transition:opacity .7s var(--ease),translate .7s var(--ease)}.js .rv.in{opacity:1;translate:0 0}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;translate:0 0}html{scroll-behavior:auto}}
-@media print{header,.hero:before,.hero:after,.vis{display:none}.js .rv{opacity:1;translate:0 0}body{background:#fff;color:#000}}
-
-500;600&family=Sora:wght@600;700&display=swap");
-
-/* Bridge layer: styles the pages rendered by app.js (public) and admin.js (admin) with the MPREC design system */
-.lg{flex-direction:column;align-items:flex-start;gap:0;line-height:1.15}
-.lg b{font:700 1.3rem var(--font-d);letter-spacing:-.01em;background:linear-gradient(120deg,var(--gold-300),var(--gold-500));-webkit-background-clip:text;background-clip:text;color:transparent}
-.lg small{font:500 .68rem var(--font-b);color:#c9d5f2}
-nav [aria-current]{background:#ffffff1f;box-shadow:inset 0 -2px var(--gold-500)}
-.btn.o{background:#ffffff0f;border:1px solid #ffffff45;box-shadow:none;color:#fff}
-.pg{position:relative;isolation:isolate;overflow:hidden;color:#fff;padding:clamp(40px,6vw,80px) 0;background:radial-gradient(50% 120% at 10% 0,#2a5bff59,transparent 60%),radial-gradient(40% 100% at 100% 100%,#c9a22738,transparent 60%),var(--navy-950);border-bottom:1px solid #c9a22759}
-.pg h1{font:700 clamp(1.9rem,4.4vw,3rem)/1.1 var(--font-d);letter-spacing:-.025em;margin:0 0 10px}.pg p{color:#c9d5f2;max-width:60ch;margin:0;font-size:1.05rem}
-.bl{justify-self:center;width:100%;max-width:300px;background:#fff;color:var(--navy-900);border-radius:16px;padding:22px 24px;box-shadow:0 30px 60px -12px #000a;rotate:3deg}
-.bl h3{font:600 .85rem var(--font-d);border-bottom:2px solid var(--gold-500);padding-bottom:8px;margin:0 0 6px}.bl div{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px dashed #b8c3dc;font-size:.92rem}
-.bx{width:22px;height:22px;border:2px solid var(--navy-900);border-radius:5px;position:relative;flex:none}.bx.y{background:var(--gold-500)}.bx.y:after{content:"";position:absolute;left:5px;top:1px;width:6px;height:11px;border:solid var(--navy-900);border-width:0 2.5px 2.5px 0;transform:rotate(40deg)}
-@media(max-width:940px){.bl{display:none}}
-ol.t{list-style:none;margin:0;padding:0 0 0 30px;border-left:2px solid var(--bd)}ol.t li{position:relative;padding:0 0 18px 16px}ol.t li:before{content:"";position:absolute;left:-39px;top:7px;width:16px;height:16px;border-radius:50%;background:var(--gold-500);border:4px solid var(--bg);box-shadow:0 0 0 2px var(--gold-500)}
-.f{display:grid;gap:16px;max-width:560px}.f label{display:grid;gap:6px;font:600 .86rem var(--font-d)}
-.f input,.f textarea,.f select{font:400 1rem var(--font-b);padding:13px 14px;border:1.5px solid var(--bd);border-radius:var(--rad-md);background:var(--sf);color:var(--fg);transition:.2s}
-.f input:focus,.f textarea:focus,.f select:focus{outline:0;border-color:var(--r);box-shadow:0 0 0 4px #2a5bff26}.f textarea{min-height:120px;resize:vertical}
-section .f{background:var(--sf);border:1px solid var(--bd);border-radius:var(--rad-lg);padding:28px;box-shadow:var(--sh-1)}
-#ts{position:fixed;bottom:24px;left:50%;translate:-50% 0;background:var(--navy-900);color:#fff;border:1px solid var(--gold-500);padding:14px 20px;border-radius:var(--rad-md);box-shadow:var(--sh-3);max-width:90vw;z-index:99}
-/* Admin */
-.ad{display:grid;grid-template-columns:248px 1fr;min-height:calc(100vh - 68px)}
-.ad aside{position:sticky;top:68px;height:calc(100vh - 68px);overflow:auto;background:var(--sf);border-right:1px solid var(--bd);padding:18px 14px;display:flex;flex-direction:column;gap:2px}
-.ad aside a{padding:10px 14px;border-radius:var(--rad-md);text-decoration:none;color:var(--fg);font:500 .9rem var(--font-b);transition:.2s}.ad aside a:hover{background:var(--cd)}
-.ad aside [aria-current]{background:linear-gradient(135deg,var(--royal-500),var(--navy-900));color:#fff;font-weight:600;box-shadow:0 8px 18px -8px #2a5bffaa}
-.ad main{padding:clamp(20px,3vw,40px);min-width:0}.ad h1{font:700 1.8rem var(--font-d);letter-spacing:-.02em;margin:0 0 18px}.ad h2{font-size:1.2rem;margin:28px 0 12px}
-@media(max-width:860px){.ad{grid-template-columns:1fr}.ad aside{position:static;height:auto;flex-direction:row;flex-wrap:wrap;border-right:0;border-bottom:1px solid var(--bd)}}
-.bar{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 18px}.bar input{flex:1;min-width:180px;font:inherit;padding:11px 14px;border:1.5px solid var(--bd);border-radius:var(--rad-md);background:var(--sf);color:var(--fg)}
-.btn.o2{background:none;color:var(--r);border:1px solid var(--bd);box-shadow:none}.btn.o2:hover{border-color:var(--r)}.btn.sm{padding:6px 12px;font-size:.78rem;border-radius:9px}
-.bd{display:inline-block;padding:3px 12px;border-radius:99px;background:var(--cd);border:1px solid var(--bd);font:600 .74rem var(--font-d)}.bd.ok{border-color:var(--ok);color:var(--ok)}.bd.no{border-color:var(--err);color:var(--err)}
-.ad .st{display:block;border:0;padding:0;margin:0 0 4px;font:700 2.2rem var(--font-d);color:var(--r)}
-.ad tbody tr:hover td{background:var(--cd)}.ad td{font-size:.9rem}
-dialog{border:1px solid var(--bd);border-radius:var(--rad-lg);background:var(--bg);color:var(--fg);width:92vw;max-width:580px;max-height:90vh;overflow:auto;padding:24px;box-shadow:var(--sh-3)}dialog::backdrop{background:#050d1f99;-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
-dialog .f,.ad .f{background:none;border:0;box-shadow:none;padding:0;max-width:none}
-@media print{.ad aside,.bar,.btn{display:none}.ad{display:block}}
-
+:root{--n:#0a1f44;--r:#1f4fd8;--g:#c9a227;--bg:#eef2fa;--cd:#fff;--fg:#0e1a33;--mu:#5a6785;--bd:#d6deef;--in:#f6f8fd}
+[data-t=dark]{--bg:#070d1c;--cd:#0e1830;--fg:#e9eefc;--mu:#93a1c4;--bd:#223158;--in:#0a1329;--r:#7b9cff}
+*{box-sizing:border-box}html,body{margin:0}body{font:15px/1.6 Inter,system-ui,sans-serif;background:var(--bg);color:var(--fg)}
+a{color:var(--r);font-weight:600}
+.sp{min-height:100vh;display:grid;grid-template-columns:1.05fr .95fr}
+.pn{position:relative;overflow:hidden;color:#fff;padding:40px 56px;display:flex;background:radial-gradient(900px 500px at 10% 0,#1f4fd8aa,transparent 60%),radial-gradient(700px 500px at 100% 100%,#c9a22744,transparent 60%),var(--n)}
+.pn:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0d 1px,transparent 1px),linear-gradient(90deg,#ffffff0d 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:radial-gradient(circle at 30% 40%,#000,transparent 75%);mask-image:radial-gradient(circle at 30% 40%,#000,transparent 75%)}
+.pi{position:relative;display:flex;flex-direction:column;justify-content:space-between;width:100%;gap:28px}
+.br{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:700 1.2rem Sora,sans-serif}
+.mk{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--g),#f1d36b);color:var(--n);display:grid;place-items:center;font:700 1.1rem Sora,sans-serif}
+.pn h2{font:700 clamp(2rem,3.4vw,3rem)/1.1 Sora,sans-serif;margin:0 0 12px}.pn h2 em{font-style:normal;color:var(--g)}.pn p{color:#c9d5f2;margin:0}
+.stack{position:relative;height:270px;margin:10px 0}
+.bp{position:absolute;width:250px;background:#fff;color:var(--n);border-radius:12px;padding:16px 18px;box-shadow:0 24px 50px #0008}
+.bp b{display:block;font:600 .8rem Sora,sans-serif;border-bottom:2px solid var(--g);padding-bottom:6px;margin-bottom:8px}
+.bp p{display:flex;gap:10px;align-items:center;margin:9px 0;color:inherit}.bp u{width:18px;height:18px;border:2px solid var(--n);border-radius:4px;position:relative;flex:none}.bp s{height:6px;flex:1;background:#d5dcee;border-radius:3px}
+.bp u.on{background:var(--g)}.bp u.on:after{content:"";position:absolute;left:4px;top:0;width:5px;height:10px;border:solid var(--n);border-width:0 2.5px 2.5px 0;transform:rotate(40deg)}
+.b1{left:0;top:40px;rotate:-7deg;opacity:.5}.b2{left:70px;top:20px;rotate:-1deg;opacity:.8}.b3{left:150px;top:0;rotate:6deg}
+.stamp{position:absolute;right:-20px;bottom:-22px;width:66px;height:66px;border-radius:50%;border:3px solid var(--g);background:var(--n);display:grid;place-items:center;color:var(--g);font:700 .62rem Sora,sans-serif;rotate:-14deg}
+@keyframes fl{50%{translate:0 -10px}}@keyframes in{from{opacity:0;translate:0 14px}}@keyframes spin{to{rotate:360deg}}
+@media(prefers-reduced-motion:no-preference){.b3{animation:fl 6s ease-in-out infinite}.b2{animation:fl 7s ease-in-out -2s infinite}.b1{animation:fl 8s ease-in-out -4s infinite}.cd2{animation:in .5s ease both}}
+.fm{display:flex;flex-direction:column;padding:24px;min-height:100vh}.tb{display:flex;gap:8px;justify-content:flex-end}
+.tb button{background:var(--cd);color:var(--fg);border:1px solid var(--bd);border-radius:99px;padding:6px 14px;font:inherit;font-size:.8rem;cursor:pointer}
+.cd2{margin:auto;width:100%;max-width:440px;background:var(--cd);border:1px solid var(--bd);border-radius:20px;padding:34px 30px;box-shadow:0 30px 60px -30px #0a1f4466}
+h1{font:700 1.7rem/1.2 Sora,sans-serif;margin:0 0 6px}.sub{color:var(--mu);margin:0 0 22px}
+.fld{position:relative;margin-bottom:14px}
+.fld input{width:100%;height:54px;padding:20px 14px 6px;font:inherit;color:var(--fg);background:var(--in);border:1.5px solid var(--bd);border-radius:12px;transition:.2s}
+.fld label{position:absolute;left:15px;top:15px;color:var(--mu);pointer-events:none;transition:.18s;transform-origin:left}
+.fld input:focus{outline:0;border-color:var(--r);box-shadow:0 0 0 4px #1f4fd826}
+.fld input:focus+label,.fld input:not(:placeholder-shown)+label{transform:translateY(-9px) scale(.78);color:var(--r)}
+.eye{position:absolute;right:10px;top:14px;background:none;border:0;color:var(--r);font:inherit;font-size:.8rem;font-weight:600;cursor:pointer}
+.go{width:100%;height:52px;border:0;border-radius:12px;background:linear-gradient(135deg,#1f4fd8,#0a1f44);color:#fff;font:600 1rem Sora,sans-serif;cursor:pointer;position:relative;box-shadow:0 10px 24px -8px #1f4fd8aa;transition:.2s}
+.go:hover{translate:0 -1px}.go:focus-visible{outline:3px solid var(--g);outline-offset:3px}.go:disabled{opacity:.75;cursor:wait}
+.go.ld{color:transparent}.go.ld:after{content:"";position:absolute;inset:0;margin:auto;width:20px;height:20px;border:3px solid #fff5;border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite}
+.al{border-radius:10px;padding:10px 14px;margin-bottom:14px;font-size:.88rem}.al[hidden]{display:none}
+.al.er{background:#c0392b1a;border:1px solid #c0392b66;color:#b3281b}.al.ok{background:#1a8a4a1a;border:1px solid #1a8a4a66;color:#13783f}.al.wn{background:#c9a2271f;border:1px solid #c9a22799}
+[data-t=dark] .al.er{color:#ff9b8d}[data-t=dark] .al.ok{color:#6fe0a0}
+.lk{background:none;border:0;color:var(--r);font:inherit;font-weight:600;cursor:pointer;text-decoration:underline;padding:0}
+.row{text-align:right;font-size:.85rem;margin:-4px 0 18px}.alt{text-align:center;margin:20px 0 0;color:var(--mu)}
+.ft{text-align:center;font-size:.75rem;color:var(--mu);margin-top:18px}
+.or{display:flex;align-items:center;gap:12px;color:var(--mu);font-size:.78rem;margin:18px 0 14px}.or:before,.or:after{content:"";flex:1;height:1px;background:var(--bd)}
+.gb{width:100%;height:50px;display:flex;align-items:center;justify-content:center;gap:12px;background:var(--cd);color:var(--fg);border:1.5px solid var(--bd);border-radius:12px;font:600 .95rem Inter,sans-serif;cursor:pointer;transition:.2s}.gb:hover{border-color:var(--r)}.gb:disabled{opacity:.7;cursor:wait}
+@media(max-width:860px){.sp{grid-template-columns:1fr}.pn{padding:24px}.stack,.pn h2+p{display:none}.pn h2{font-size:1.5rem}.fm{min-height:0}}
 </style>
 </head>
-<body data-p="login">
-<div id="app"></div>
-<script>
-/* Firebase web config (project khig-f9918) */
-window.MPREC={
-  electionDate:"2027-01-20T08:00:00+03:00", // PLACEHOLDER: set the real election date, or "" to hide the countdown
-  firebase:{
-    apiKey:"AIzaSyCv5lQubEGAeEDGlYJaGDz8KaB-rTV7Kfw",
-    authDomain:"khig-f9918.firebaseapp.com",
-    projectId:"khig-f9918",
-    storageBucket:"khig-f9918.firebasestorage.app",
-    messagingSenderId:"872498403578",
-    appId:"1:872498403578:web:6dc26642e8aea619201143",
-    measurementId:"G-CPC2MFE06Z"
-  }
-};
-
-</script>
+<body data-p="login" data-base="">
+<div id="app">
+<main class="sp">
+<aside class="pn"><div class="pi">
+<a class="br" href="index.html"><span class="mk">M</span>MPREC</a>
+<div><h2>Your Voice.<br><em>Your Vote.</em><br>Your Representation.</h2><p>MPR Electoral Commission · TIA Mtwara</p></div>
+<div class="stack" aria-hidden="true">
+<div class="bp b1"><b>President</b><p><u></u><s></s></p><p><u></u><s></s></p></div>
+<div class="bp b2"><b>Vice President</b><p><u></u><s></s></p><p><u></u><s></s></p></div>
+<div class="bp b3"><b>General Secretary</b><p><u class="on"></u><s></s></p><p><u></u><s></s></p><span class="stamp">OFFICIAL</span></div>
+</div>
+<p style="font-size:.8rem">Official platform sponsor: LetsStudy Pro</p>
+</div></aside>
+<section class="fm">
+<div class="tb"><button type="button" id="lang">Kiswahili</button><button type="button" id="theme">Light/Dark</button></div>
+<div class="cd2">
+<h1 id="heading">Welcome back</h1>
+<p class="sub" id="subtitle">Sign in to vote and track your registration.</p>
+<div id="al" class="al" hidden role="alert"></div>
+<form id="f">
+<div class="fld"><input id="email" name="email" type="email" autocomplete="email" placeholder=" " required><label for="email">Email</label></div>
+<div class="fld"><input id="password" name="password" type="password" autocomplete="current-password" placeholder=" " required><label for="password">Password</label><button type="button" class="eye" id="eye">Show</button></div>
+<p class="row"><a href="forgot-password.html">Forgot password?</a></p>
+<button class="go" id="go" type="submit">Sign in</button>
+</form>
+<div class="or"><span id="or">or</span></div>
+<button type="button" class="gb" id="gg">
+<svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.1-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>
+<span id="googleText">Continue with Google</span></button>
+<p class="alt" id="alt">New voter? <a href="voter-registration.html">Register</a></p>
+</div>
+<p class="ft"><a href="admin/login.html" style="font-weight:400" id="adminLink">Commission staff? Admin sign in</a></p>
+</section></main>
+</div>
 <script type="module">
-import {initializeApp} from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js';
-import {getAuth,signInWithEmailAndPassword,onAuthStateChanged,signOut} from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js';
-import {getFirestore,collection,doc,getDoc,getDocs,addDoc,setDoc,updateDoc,deleteDoc,query,orderBy,limit,serverTimestamp,getCountFromServer} from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js';
-const cfg=(window.MPREC||{}).firebase||{},S=document.body.dataset.p,$=s=>document.querySelector(s),app=$('#app');
-const h=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-document.documentElement.dataset.t=localStorage.getItem('t')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
-const R={sysadmin:'System Administrator',commissioner:'Election Commissioner',returning:'Returning Officer',voter_officer:'Voter Registration Officer',candidate_officer:'Candidate Officer',complaints_officer:'Complaints Officer',observer:'Observer / Auditor'};
-const ST={
-voters:{t:'Voters',c:'voters',w:['voter_officer'],f:[['name','Full name'],['regNo','Registration number'],['class','Class'],['year','Year of study'],['phone','Phone'],['status','Status','s',['Pending','Verified','Rejected']]],cols:['name','regNo','class','status']},
-candidates:{t:'Candidates',c:'candidates',w:['candidate_officer'],f:[['name','Full name'],['candidateId','Candidate ID'],['position','Position contested'],['class','Class'],['year','Year of study'],['bio','Biography','a'],['manifesto','Manifesto','a'],['status','Application status','s',['Submitted','Under Review','Approved','Rejected']]],cols:['name','candidateId','position','status']},
-positions:{t:'Positions',c:'positions',w:[],f:[['name','Position name'],['seats','Seats','n']],cols:['name','seats']},
-elections:{t:'Elections',c:'elections',w:[],f:[['name','Election name'],['status','Stage','s',['Draft','Registration','Nomination','Campaign','Voting','Counting','Closed']],['regStart','Registration opens','d'],['regEnd','Registration closes','d'],['nomEnd','Nominations close','d'],['campStart','Campaign starts','d'],['campEnd','Campaign ends','d'],['electionDay','Election day','d'],['appealsEnd','Appeals close','d']],cols:['name','status','electionDay']},
-results:{t:'Results',c:'results',w:['returning'],f:[['election','Election'],['position','Position'],['candidate','Candidate'],['votes','Votes','n'],['status','Status','s',['Provisional','Under Verification','Official']]],cols:['position','candidate','votes','status']},
-complaints:{t:'Complaints',c:'complaints',w:['complaints_officer'],f:[['ref','Reference number'],['name','Complainant'],['regNo','Registration number'],['subject','Subject'],['details','Details','a'],['status','Status','s',['Received','In Review','Resolved','Rejected']],['decision','Decision','a']],cols:['ref','subject','name','status']},
-announcements:{t:'Announcements',c:'announcements',w:[],f:[['title','Title'],['type','Type','s',['Notice','Nomination','Guideline','Schedule change','Results']],['body','Message','a'],['state','State','s',['Draft','Published']]],cols:['title','type','state']},
-audit:{t:'Audit logs',c:'auditLogs',ro:1,f:[],cols:['createdAt','email','action','col','docId']},
-users:{t:'Roles & users',c:'admins',only:1,id:'uid',f:[['uid','Auth UID (Firebase Authentication)'],['name','Name'],['email','Email'],['role','Role','s',Object.keys(R)],['active','Active','s',['true','false']]],cols:['name','email','role','active']},
-settings:{t:'Settings',c:'settings',single:'main',w:[],f:[['electionName','Election name'],['electionDate','Election date and time','dt'],['contactEmail','Contact email']]}};
-const NAV=[['dashboard','Overview'],['voters','Voters'],['candidates','Candidates'],['positions','Positions'],['elections','Elections'],['results','Results'],['complaints','Complaints'],['announcements','Announcements'],['reports','Reports'],['audit','Audit logs'],['users','Roles & users'],['settings','Settings']];
-if(!cfg.projectId){app.innerHTML='<div class=w><p class=nt>Add your Firebase web config in config/firebase-config.js first.</p></div>'}
-else{
-const auth=getAuth(initializeApp(cfg)),db=getFirestore(auth.app);let me;
-const can=k=>{const c=ST[k];return !c.ro&&(c.only?me.role==='sysadmin':['sysadmin','commissioner'].includes(me.role)||(c.w||[]).includes(me.role))};
-const fmt=v=>v&&v.toDate?v.toDate().toLocaleString():h(v);
-const bd=v=>`<span class="bd${/^(Approved|Verified|Official|Resolved|Published|true)$/.test(v)?' ok':/^(Rejected|false)$/.test(v)?' no':''}">${h(v)}</span>`;
-const LB={createdAt:'When',email:'Admin',action:'Action',col:'Collection',docId:'Document'};
-const lab=(c,k)=>(c.f.find(x=>x[0]===k)||[])[1]||LB[k]||k;
-const log=(action,col,docId)=>addDoc(collection(db,'auditLogs'),{uid:me.uid,email:me.email,role:me.role,action,col,docId,createdAt:serverTimestamp()});
-const draw=(t,i)=>{app.innerHTML=`<header><div class=w><a class=lg href=dashboard.html><b>MPREC</b><small>Admin Control Center</small></a><nav><span style="font-size:.8rem">${h(me.name||me.email)} · ${R[me.role]||h(me.role)}</span><button id=so>Sign out</button></nav></div></header><div class=ad><aside>${NAV.map(([s,l])=>`<a href=${s}.html${s===S?' aria-current=page':''}>${l}</a>`).join('')}</aside><main><h1>${t}</h1>${i}</main></div>`;$('#so').onclick=()=>signOut(auth)};
-const fields=(c,row={},ro)=>c.f.map(([k,l,t,o])=>{const v=row[k]??'',a=`name=${k}${ro?' disabled':''}`;return `<label>${l}${t==='a'?`<textarea ${a}>${h(v)}</textarea>`:t==='s'?`<select ${a}>${o.map(x=>`<option${String(v)===String(x)?' selected':''}>${h(x)}</option>`).join('')}</select>`:`<input ${a} type=${{d:'date',n:'number',dt:'datetime-local'}[t]||'text'} value="${h(v)}">`}</label>`}).join('');
-const collect=(c,r)=>Object.fromEntries(c.f.map(([k,,t])=>{const v=r.querySelector(`[name=${k}]`).value;return [k,t==='n'?Number(v):k==='active'?v==='true':v]}));
-const ts=v=>v&&v.toMillis?v.toMillis():0;
-const rowsOf=async(col,n=300)=>(await getDocs(collection(db,col))).docs.map(d=>({id:d.id,...d.data()})).sort((a,b)=>ts(b.createdAt)-ts(a.createdAt)).slice(0,n);
-async function csv(col){const rows=(await getDocs(collection(db,col))).docs.map(d=>({id:d.id,...d.data()})),ks=[...new Set(rows.flatMap(Object.keys))],e=v=>'"'+String(v&&v.toDate?v.toDate().toISOString():v??'').replace(/"/g,'""')+'"';
-const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+[ks.join(','),...rows.map(r=>ks.map(k=>e(r[k])).join(','))].join('\n')],{type:'text/csv'}));a.download=col+'.csv';a.click();log('export',col,'-')}
-function dlg(k,row){const c=ST[k],d=document.createElement('dialog');d.innerHTML=`<form class=f>${fields(c,row)}<p><button class=btn>Save</button> <button type=button class="btn o2" id=cx>Cancel</button></p></form>`;document.body.append(d);d.showModal();
-if(row&&c.id)d.querySelector(`[name=${c.id}]`).disabled=true;$('#cx').onclick=()=>d.remove();
-d.querySelector('form').onsubmit=async e=>{e.preventDefault();const v=collect(c,e.target);try{let id;
-if(row){id=row.id;await updateDoc(doc(db,c.c,id),{...v,updatedAt:serverTimestamp()})}
-else if(c.id){id=v[c.id];await setDoc(doc(db,c.c,id),{...v,createdAt:serverTimestamp()})}
-else id=(await addDoc(collection(db,c.c),{...v,createdAt:serverTimestamp()})).id;
-await log(row?'update':'create',c.c,id);location.reload()}catch(x){alert('Not saved: '+x.message)}}}
-async function table(k){const c=ST[k],w=can(k);let rows;try{rows=await rowsOf(c.c)}catch(x){return draw(c.t,`<p class=nt>Could not load: ${h(x.message)}</p>`)}
-draw(c.t,`<p class=bar><input id=q placeholder="Search" aria-label=Search>${w?'<button class=btn id=add>Add</button>':''}<button class="btn o2" id=ex>Export CSV</button></p><div style="overflow-x:auto"><table><thead><tr>${c.cols.map(x=>`<th>${lab(c,x)}</th>`).join('')}<th></th></tr></thead><tbody id=tb></tbody></table></div>`);
-const paint=()=>{const q=$('#q').value.toLowerCase();$('#tb').innerHTML=rows.filter(r=>JSON.stringify(r).toLowerCase().includes(q)).map(r=>`<tr>${c.cols.map(x=>`<td>${c.f.find(f=>f[0]===x&&f[2]==='s')?bd(r[x]):fmt(r[x])}</td>`).join('')}<td>${w&&r.id!==me.uid?`<button class="btn sm o2" data-e=${r.id}>Edit</button> <button class="btn sm o2" data-d=${r.id}>Delete</button>`:''}</td></tr>`).join('')||`<tr><td colspan=9>Nothing here yet.</td></tr>`};
-paint();$('#q').oninput=paint;$('#ex').onclick=()=>csv(c.c);if(w)$('#add').onclick=()=>dlg(k);
-$('#tb').onclick=async e=>{const id=e.target.dataset.e||e.target.dataset.d;if(!id)return;if(e.target.dataset.e)dlg(k,rows.find(r=>r.id===id));else if(confirm('Delete this record? This is logged.')){await deleteDoc(doc(db,c.c,id));await log('delete',c.c,id);location.reload()}}}
-async function single(k){const c=ST[k],ref=doc(db,c.c,c.single),w=can(k),s=await getDoc(ref);draw(c.t,`<form class=f id=sf>${fields(c,s.exists()?s.data():{},!w)}${w?'<button class=btn>Save</button>':''}<p id=msg></p></form>`);
-$('#sf').onsubmit=async e=>{e.preventDefault();await setDoc(ref,{...collect(c,e.target),updatedAt:serverTimestamp()},{merge:true});await log('update',c.c,c.single);$('#msg').textContent='Saved.'}}
-async function dash(){const n=async c=>{try{return (await getCountFromServer(collection(db,c))).data().count}catch{return '-'}};
-const cards=[['Voters','voters'],['Candidates','candidates'],['Complaints','complaints'],['Announcements','announcements']];const vals=await Promise.all(cards.map(x=>n(x[1])));let lg=[];try{lg=await rowsOf('auditLogs',10)}catch{}
-draw('Overview',`<ul class=g>${cards.map((x,i)=>`<li class=c><div class=st>${vals[i]}</div>${x[0]}</li>`).join('')}</ul><p class=nt>Online voting is not enabled. It needs an independent security review and institutional approval first.</p><h2>Recent activity</h2><table><tr><th>When</th><th>Admin</th><th>Action</th><th>Record</th></tr>${lg.map(r=>`<tr><td>${fmt(r.createdAt)}</td><td>${h(r.email)}</td><td>${h(r.action)}</td><td>${h(r.col)}/${h(r.docId)}</td></tr>`).join('')||'<tr><td colspan=4>No activity yet.</td></tr>'}</table>`)}
-function reports(){const L=[['Voter registration report','voters'],['Candidate nomination report','candidates'],['Results report','results'],['Complaints report','complaints'],['Election officer activity report','auditLogs']];
-draw('Reports',`<p>CSV files open directly in Excel. For PDF, use Print and choose Save as PDF.</p><ul class=g>${L.map(x=>`<li class=c>${x[0]}<br><button class="btn sm" data-c=${x[1]}>Download CSV</button></li>`).join('')}</ul><p><button class="btn o2" onclick=print()>Print / Save as PDF</button></p>`);
-document.querySelector('ul.g').onclick=e=>e.target.dataset.c&&csv(e.target.dataset.c)}
-function loginUI(){const e=new URLSearchParams(location.search).get('e');app.innerHTML=`<section><div class=w><h1>MPREC Admin</h1>${e?'<p class=nt>This account is not an active admin.</p>':''}<form class=f id=lf><label>Email<input type=email name=em required></label><label>Password<input type=password name=pw required></label><button class=btn>Sign in</button><p id=er></p></form></div></section>`;
-$('#lf').onsubmit=async x=>{x.preventDefault();try{await signInWithEmailAndPassword(auth,x.target.em.value,x.target.pw.value)}catch{$('#er').textContent='Wrong email or password.'}}}
-onAuthStateChanged(auth,async u=>{
-if(!u){S==='login'?loginUI():location.href='login.html';return}
-const s=await getDoc(doc(db,'admins',u.uid));
-if(!s.exists()||s.data().active!==true){await signOut(auth);location.href='login.html?e=1';return}
-me={uid:u.uid,email:u.email,...s.data()};
-if(S==='login'){location.href='dashboard.html';return}
-if(S==='dashboard')dash();else if(S==='reports')reports();else{const c=ST[S];if(c.only&&me.role!=='sysadmin')draw(c.t,'<p class=nt>Only the System Administrator can open this page.</p>');else c.single?single(S):table(S)}})}
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import {getAuth,signInWithEmailAndPassword,GoogleAuthProvider,signInWithPopup,sendEmailVerification,onAuthStateChanged,signOut} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import {getFirestore,doc,getDoc} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
+const firebaseConfig={
+ apiKey:"AIzaSyCv5lQubEGAeEDGlYJaGDz8KaB-rTV7Kfw",
+ authDomain:"khig-f9918.firebaseapp.com",
+ projectId:"khig-f9918",
+ storageBucket:"khig-f9918.firebasestorage.app",
+ messagingSenderId:"872498403578",
+ appId:"1:872498403578:web:6dc26642e8aea619201143",
+ measurementId:"G-CPC2MFE06Z"
+};
+const app=initializeApp(firebaseConfig);
+const auth=getAuth(app);
+const db=getFirestore(app);
+const $=s=>document.querySelector(s);
+const alertBox=$("#al");
+let lang=localStorage.getItem("l")||"en";
+
+const words={
+ en:{
+  heading:"Welcome back",subtitle:"Sign in to vote and track your registration.",email:"Email",password:"Password",forgot:"Forgot password?",signin:"Sign in",or:"or",google:"Continue with Google",alt:'New voter? <a href="voter-registration.html">Register</a>',admin:"Commission staff? Admin sign in",show:"Show",hide:"Hide",language:"Kiswahili",bad:"Incorrect email or password.",verify:"Please verify your email before signing in. A new verification email has been sent.",noProfile:"No voter registration profile was found. Please register first.",network:"Network error. Check your internet connection.",generic:"Unable to sign in. Please try again.",googleCancel:"Google sign-in was cancelled.",googleNoProfile:"No voter registration profile was found for this Google account. Please register first."
+ },
+ sw:{
+  heading:"Karibu tena",subtitle:"Ingia ili kupiga kura na kufuatilia usajili wako.",email:"Barua pepe",password:"Nenosiri",forgot:"Umesahau nenosiri?",signin:"Ingia",or:"au",google:"Endelea na Google",alt:'Mpiga kura mpya? <a href="voter-registration.html">Jisajili</a>',admin:"Mfanyakazi wa tume? Ingia kama admin",show:"Onyesha",hide:"Ficha",language:"English",bad:"Barua pepe au nenosiri si sahihi.",verify:"Thibitisha barua pepe yako kabla ya kuingia. Tumetuma kiungo kipya cha uthibitisho.",noProfile:"Akaunti ya usajili wa mpiga kura haijapatikana. Tafadhali jisajili kwanza.",network:"Tatizo la mtandao. Angalia muunganisho wako.",generic:"Imeshindikana kuingia. Tafadhali jaribu tena.",googleCancel:"Umeghairi kuingia kwa Google.",googleNoProfile:"Usajili wa mpiga kura haujapatikana kwa akaunti hii ya Google. Tafadhali jisajili kwanza."
+ }
+};
+function t(k){return words[lang][k]||words.en[k]||k}
+function showMessage(text,type="er"){alertBox.textContent=text;alertBox.hidden=!text;alertBox.className="al "+type}
+function applyLanguage(){
+ document.documentElement.lang=lang;
+ $("#heading").textContent=t("heading");$("#subtitle").textContent=t("subtitle");
+ $('label[for="email"]').textContent=t("email");$('label[for="password"]').textContent=t("password");
+ $('a[href="forgot-password.html"]').textContent=t("forgot");$("#go").textContent=t("signin");
+ $("#or").textContent=t("or");$("#googleText").textContent=t("google");
+ $("#alt").innerHTML=t("alt");$("#adminLink").textContent=t("admin");
+ $("#eye").textContent=$("#password").type==="password"?t("show"):t("hide");
+ $("#lang").textContent=t("language");
+}
+$("#lang").addEventListener("click",()=>{lang=lang==="en"?"sw":"en";localStorage.setItem("l",lang);applyLanguage()});
+$("#theme").addEventListener("click",()=>{const root=document.documentElement;root.dataset.t=root.dataset.t==="dark"?"light":"dark";localStorage.setItem("t",root.dataset.t)});
+$("#eye").addEventListener("click",()=>{const input=$("#password");input.type=input.type==="password"?"text":"password";$("#eye").textContent=input.type==="password"?t("show"):t("hide")});
+
+async function checkVoter(user){
+ const voterRef=doc(db,"voters",user.uid);
+ const voterSnap=await getDoc(voterRef);
+ return voterSnap.exists();
+}
+$("#f").addEventListener("submit",async event=>{
+ event.preventDefault();showMessage("");
+ const button=$("#go");button.disabled=true;button.classList.add("ld");
+ try{
+  const email=$("#email").value.trim();
+  const password=$("#password").value;
+  const result=await signInWithEmailAndPassword(auth,email,password);
+  const user=result.user;
+  if(!user.emailVerified){
+   try{await sendEmailVerification(user)}catch(e){console.warn("Could not resend verification email",e)}
+   showMessage(t("verify"),"wn");
+   await signOut(auth);
+   return;
+  }
+  const exists=await checkVoter(user);
+  if(!exists){showMessage(t("noProfile"),"wn");await signOut(auth);return}
+  location.assign("voter-portal.html");
+ }catch(error){
+  console.error("MPREC sign-in error:",error);
+  if(error.code==="auth/invalid-credential"||error.code==="auth/wrong-password"||error.code==="auth/user-not-found"||error.code==="auth/invalid-email")showMessage(t("bad"));
+  else if(error.code==="auth/network-request-failed")showMessage(t("network"));
+  else showMessage(t("generic"));
+ }finally{button.disabled=false;button.classList.remove("ld")}
+});
+$("#gg").addEventListener("click",async()=>{
+ const button=$("#gg");button.disabled=true;showMessage("");
+ try{
+  const result=await signInWithPopup(auth,new GoogleAuthProvider());
+  const user=result.user;
+  const exists=await checkVoter(user);
+  if(!exists){showMessage(t("googleNoProfile"),"wn");await signOut(auth);return}
+  location.assign("voter-portal.html");
+ }catch(error){
+  console.error("MPREC Google sign-in error:",error);
+  if(error.code==="auth/popup-closed-by-user"||error.code==="auth/cancelled-popup-request")showMessage(t("googleCancel"),"wn");
+  else if(error.code==="auth/network-request-failed")showMessage(t("network"));
+  else showMessage(t("generic"));
+ }finally{button.disabled=false}
+});
+onAuthStateChanged(auth,async user=>{
+ if(!user||!user.emailVerified)return;
+ try{
+  if(await checkVoter(user))location.replace("voter-portal.html");
+ }catch(error){console.error("Could not verify existing voter profile:",error)}
+});
+applyLanguage();
 </script>
 </body>
 </html>
